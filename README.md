@@ -80,8 +80,11 @@ Some of the projects I've worked on while developing my engineering skills.
 
 Project| What it does| Technologies
 "DevSignal" (https://github.com/Babs-unique/DevSignal)| Developer-focused platform for actionable feedback on GitHub projects and resumes.| React, TypeScript, Node.js
+
 QueueBox| Background job processing system with separate API and worker architecture.| NestJS, BullMQ, Redis, PostgreSQL
+
 Insighta| Backend-focused application exploring external APIs, OAuth, RBAC, and security.| Node.js, TypeScript
+
 URLStream| Video/file streaming backend exploring uploads, HTTP range requests, and storage management.| NestJS, PostgreSQL, Prisma
 
 Explore my repositories for implementation details and ongoing experiments.
